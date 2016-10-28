@@ -13,13 +13,13 @@ Updates
 
 * Function to load external text ASCII text file was created (Matt)
 * Github is now an organization and all members are admins (Mitchel P)
-* Jed is leaving team
-* Liam is leaving team
 
 Reminders
 =========
 
 * Update the backlog when tasks are completed or when new features are wanted
+* Jed is leaving team
+* Liam is leaving team
 
 Decisions
 =========
