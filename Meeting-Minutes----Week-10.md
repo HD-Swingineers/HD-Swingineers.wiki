@@ -19,7 +19,6 @@ Reminders
 
 * Update the backlog when tasks are completed or when new features are wanted
 * Jed is leaving team
-* Liam is leaving team
 
 Decisions
 =========
@@ -27,6 +26,7 @@ Decisions
 * Next game(s) to implement
   - Snake
   - Maze game
+  - Noughts and crosses
 
 Actions
 =======
@@ -37,4 +37,8 @@ Actions
 
 * Create Snake game
   - Who: Michael P
+  - When: Friday 21 October
+
+* Create Noughts and crosses
+  - Who: Liam
   - When: Friday 21 October
