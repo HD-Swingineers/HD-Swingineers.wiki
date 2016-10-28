@@ -32,7 +32,6 @@ Actions
 * Integrate ASCII art into Hangman
   - Who: Jed
   - When: Friday 14 October
-  - Notes: Keep display code separate from internal code so next week it is easy to integrate with Matt's thing
 
 * Transfer ownership of GitHub repo to an organization
   - Who: Michael
