@@ -1,6 +1,9 @@
 Date/Location: 30-09-2016, AMDC 303
+
 Attendees: J.S, M.S, M.P, LN, M.S 
+
 Start Time: 1:30pm
+
 End Time: 2:15pm
 
 Decisions
