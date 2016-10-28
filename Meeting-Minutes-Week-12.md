@@ -24,4 +24,6 @@ Reminders
 Actions
 =======
 
-* Revise material for project presentation today
+* Revise material for project presentation
+  - Who: Everyone
+  - When: 2:30pm today
