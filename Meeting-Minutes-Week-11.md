@@ -26,6 +26,14 @@ Actions
   - Who: Matt
   - When: Wednesday 26 October
 
+* Create Pacman
+  - Who: Matt
+  - When: Friday 26 October
+
 * Create Noughts and Crosses
   - Who: Michael P
+  - When: Friday 21 October
+
+* Create about page
+  - Who: Micheal P
   - When: Friday 21 October
