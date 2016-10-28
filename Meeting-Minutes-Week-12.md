@@ -2,7 +2,7 @@ Date: 14-10-2016
 
 Location: AMDC 302
 
-Attendees: J.S, M.S, M.P, LN, M.S
+Attendees: M.S, M.P, LN, M.S
 
 Start Time: 12:40pm
 
