@@ -1,42 +1,62 @@
-Date: 16 Sep 2016,
+Date/Location: 16-09-2016, AMDC 303
 
-Location: AMDC Swinburne
+Attendees: J.S, M.S, M.P, LN 
 
-Attendees: Michael, Matt, Michael Shim, Liam, Jed
+Start Time: 2:00pm
 
-Start Time: 1:30
-
-End Time: 2:30
-
+End Time: 3:15pm
 
 Decisions
 =========
+* Decide on the project?
+  - Team Management Software
+    - Group chat program
+    - Notice board and to-do list
+    - Timer and logging
+  - Gamification Application
+    - Motivational Encouragement tool
+    - Time and task management
+    - Habit tracker
 
-* Made a mindmap of ideas
-* Discussed ideas for the project
-* Made a decision that included everyone's vote as to what the project will be
-  - project management software
-* Discussed the coding language that will be used
-  - C#
-  - Bash
-* Discussed coding conventions 
-  - Standard C# conventions
+* Do we need more team members?
+  - No, although we may have an extra member who wasn't in the meeting.
+
+* Do we want to build legacy project?
+  - No, would be easier for us to implement features of our own
+    - Spend less time trying to learn the code.
+
+* Coding and documentation conventions?
+  - Using C# to code.
+  - Codeing standards will be added to the Wiki
+
+* What role is everyone?
+  - Project Owner: Michael Shim
+  - Team Leader: Varies
+  - Team Members: Everyone
 
 Actions
 =======
+* Ask if the Project owner can code.
+  - Who: Jed
+  - When: ASAP
+  - How: Email Lecturer
 
-## For Today
+* Register Team
+  - Who: Michael
+  - When: ASAP
+  - How: Email Lecturer
 
-* Everyone has to have a say and contribute to ideas
-* Everyone has to sign a contract of work agreement that says they will do the work in a timely manner.
-* Everyone agrees upon an idea for a project
+* Book another meeting soon:
+  - Who: Liam
+  - When: ASAP
+  - How: Swinburne website
 
-## By Next Meeting
+* Feature ideas for project
+  - Who: Everyone
+  - When: Before Next meeting
+  - How: Upload to trello.
 
-* Michael S - Set up all development management tools, trello, toggl, gitgub and slack 
-* Michael S - Create iteration cycles that will be used to plan the project (backlog)
-* Michael - Help Michael S in the above task (backlog)
-* Jed - Create timeline
-* Matt - Help Jed in creating timeline
-* Liam - allocate tasks from backlog to each individual
-* Liam - research possible GUI for designing applications
+* Organise features in to topics
+  - Who: Everyone
+  - When: Start on the 7/09
+  - How: Trello boards
