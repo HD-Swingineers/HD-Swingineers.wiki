@@ -29,5 +29,5 @@ Actions
   - When: Tuesday 4 October
 
 * Create index page
-  - Who: Mitchel P
+  - Who: Michael P
   - When: Friday 7 October
