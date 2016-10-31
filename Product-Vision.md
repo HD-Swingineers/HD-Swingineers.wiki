@@ -1,1 +1,1 @@
-WIP
+https://docs.google.com/document/d/1k_Dn7Z-iRhycOoXUD8U7jCq4YxLf8ofNta7gK1Jt5XQ/edit#
