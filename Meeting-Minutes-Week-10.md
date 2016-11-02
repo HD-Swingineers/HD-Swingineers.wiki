@@ -13,6 +13,7 @@ Updates
 
 * Function to load external text ASCII text file was created (Matt)
 * Github is now an organization and all members are admins (Mitchel P)
+* Project now has CI (using Travis CI) (Matt)
 
 Reminders
 =========
