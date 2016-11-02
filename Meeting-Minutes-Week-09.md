@@ -35,8 +35,12 @@ Actions
 
 * Transfer ownership of GitHub repo to an organization
   - Who: Michael
-  - When: Wednesday 12 October
+  - When: Monday 12 October
 
 * Setup Github pages and the project
   - Who: Micheal
+  - When: Friday 14 October
+
+* Setup Continuous Intergration
+  - Who: Matt
   - When: Friday 14 October
